@@ -261,6 +261,7 @@ export const BookCover3D: React.FC<BookCover3DProps> = ({
                   strokeLinejoin="round"
                 />
 
+
                 {/* Bottom UI bar */}
                 <rect x="14" y="84" width="28" height="3" rx="1.5" fill="#2F664E" />
               </g>
